@@ -1,3 +1,5 @@
+[中文](README.zh-CN.md) | English
+
 # grape-ctl
 
 Lightweight local control script for **Grape Worker** on macOS — filling the lifecycle gaps that upstream `start-worker.sh`, `grape-cli`, and `grape-kit` don't cover:
